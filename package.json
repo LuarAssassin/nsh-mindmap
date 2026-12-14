@@ -1,0 +1,42 @@
+{
+  "name": "nsh-mindmap",
+  "type": "module",
+  "version": "0.1.0",
+  "packageManager": "bun@1.4.5",
+  "description": "Agent-friendly, zero-WebView native mindmap and outline engine for Native Shell (nsh.dev)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LuarAssassin/nsh-mindmap.git"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./core": "./src/core/index.ts"
+  },
+  "files": ["src"],
+  "scripts": {
+    "prepare": "lefthook install",
+    "dev": "bun scripts/nsh-exec.ts run App.tsx",
+    "structure": "bun scripts/check-structure.ts",
+    "typecheck": "bun scripts/nsh-exec.ts check && tsc --noEmit -p tsconfig.scripts.json",
+    "lint": "eslint --cache --cache-location node_modules/.cache/eslint .",
+    "test": "bun scripts/nsh-exec.ts test && bun --bun vitest --run scripts/test",
+    "knip": "knip",
+    "format": "bun --bun dprint fmt",
+    "check": "bun --bun dprint check && bun run structure && bun run typecheck && bun run lint && bun run test && bun run knip"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^9.5.1",
+    "@types/node": "^22.19.19",
+    "bun-types": "^1.3.10",
+    "dprint": "^0.60.1",
+    "eslint": "^10.14.0",
+    "github-slugger": "^2.0.0",
+    "globals": "^17.14.0",
+    "knip": "^6.44.1",
+    "lefthook": "^2.2.2",
+    "mdast-util-from-markdown": "^2.1.0",
+    "typescript": "5.9.3",
+    "vitest": "^4.1.9"
+  }
+}

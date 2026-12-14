@@ -1,0 +1,25 @@
+{
+  "lineWidth": 80,
+  "indentWidth": 2,
+  "newLineKind": "lf",
+  "biome": {
+    "indentStyle": "space",
+    "quoteStyle": "double"
+  },
+  "excludes": [
+    "**/node_modules",
+    "**/out",
+    "**/dist",
+    "**/.nsh",
+    "bun.lock",
+    "docs",
+    "AGENTS.md",
+    "DESIGN.md"
+  ],
+  "plugins": [
+    "npm:@dprint/biome@0.13.13",
+    "npm:@dprint/json@0.25.2",
+    "npm:@dprint/markdown@0.26.0",
+    "npm:dprint-plugin-yaml@0.6.0"
+  ]
+}

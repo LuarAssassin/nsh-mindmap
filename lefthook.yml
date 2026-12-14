@@ -1,0 +1,8 @@
+assert_lefthook_installed: true
+rc: ./scripts/lefthook-rc.sh
+
+pre-commit:
+  jobs:
+    - name: format
+      run: bunx --bun dprint fmt --allow-no-files {staged_files}
+      stage_fixed: true

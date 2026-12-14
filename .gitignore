@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+dist/
+out/
+.nsh/
+**/.nsh/
+.env
+.env.*
+docs/
+AGENTS.md
+DESIGN.md
